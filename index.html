@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quint Creators — Cinematic Content Studio</title>
+  <meta name="description"
+    content="Quint Creators is a cinematic content studio — scripting, lighting, shooting, design and edit, delivered as one continuous frame.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="grain"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#top" class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="28" height="28">
+            <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.4" />
+            <path
+              d="M20 4 L20 12 M20 28 L20 36 M4 20 L12 20 M28 20 L36 20 M8.9 8.9 L14.2 14.2 M25.8 25.8 L31.1 31.1 M8.9 31.1 L14.2 25.8 M25.8 14.2 L31.1 8.9"
+              stroke="currentColor" stroke-width="1.1" />
+            <circle cx="20" cy="20" r="6.5" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="logo-text">QUINT<span class="logo-sub">CREATORS</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#services"><span>01</span>Services</a>
+        <a href="#work"><span>02</span>Work</a>
+        <a href="#team"><span>03</span>Team</a>
+        <a href="#contact"><span>04</span>Contact</a>
+      </nav>
+      <a href="#contact" class="nav-cta">Start a project</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-glow"></div>
+      <svg class="hero-rings" viewBox="0 0 800 800" aria-hidden="true">
+        <circle cx="400" cy="400" r="180" />
+        <circle cx="400" cy="400" r="280" />
+        <circle cx="400" cy="400" r="380" />
+      </svg>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow" data-reveal>Content studio — five crafts, one frame</p>
+      <h1 class="hero-title" data-reveal>
+        <span class="line">Every story</span>
+        <span class="line">deserves a</span>
+        <span class="line line-accent">proper <em>take</em>.</span>
+      </h1>
+      <p class="hero-desc" data-reveal>
+        Quint Creators scripts, lights, shoots, designs and edits — for brands, weddings,
+        reels and everything in between. One crew, five disciplines, zero shortcuts.
+      </p>
+      <div class="hero-actions" data-reveal>
+        <a href="#work" class="btn btn-primary">See the work</a>
+        <a href="#services" class="btn btn-ghost">What we do</a>
+      </div>
+    </div>
+
+    <div class="hero-scrub" aria-hidden="true">
+      <div class="scrub-track">
+        <span>SCRIPTING</span><span>LIGHTING</span><span>SHOOTING</span><span>DESIGN</span><span>EDITING</span>
+        <span>SCRIPTING</span><span>LIGHTING</span><span>SHOOTING</span><span>DESIGN</span><span>EDITING</span>
+      </div>
+    </div>
+
+    <a href="#services" class="scroll-cue" aria-label="Scroll to services">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services">
+    <div class="section-head">
+      <p class="eyebrow" data-reveal>What we do</p>
+      <h2 data-reveal>Five crafts.<br>One continuous take.</h2>
+      <p class="section-desc" data-reveal>
+        Every project moves through the same reel — from the first word of the script
+        to the final export. Expand a frame to see what's inside.
+      </p>
+    </div>
+
+    <div class="reel" id="reel">
+
+      <article class="frame" data-reveal tabindex="0">
+        <div class="frame-top">
+          <span class="frame-index">I</span>
+          <span class="frame-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="1.2" />
+              <path d="M8 9h8M8 13h8M8 17h4" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+          </span>
+        </div>
+        <h3>Content &amp; Scripting</h3>
+        <p>The blueprint before the camera rolls — tone, arc and intent, decided first.</p>
+        <ul class="frame-list">
+          <li>Informative</li>
+          <li>Promotional</li>
+          <li>Storytelling</li>
+          <li>Drama</li>
+        </ul>
+      </article>
+
+      <article class="frame" data-reveal tabindex="0">
+        <div class="frame-top">
+          <span class="frame-index">II</span>
+          <span class="frame-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.2" />
+              <path
+                d="M12 2v3M12 19v3M2 12h3M19 12h3M4.5 4.5l2.1 2.1M17.4 17.4l2.1 2.1M4.5 19.5l2.1-2.1M17.4 6.6l2.1-2.1"
+                stroke="currentColor" stroke-width="1.2" />
+            </svg>
+          </span>
+        </div>
+        <h3>Lighting &amp; Shoot</h3>
+        <p>Set built and lit for the format — a wedding needs warmth, a product needs precision.</p>
+        <ul class="frame-list">
+          <li>Product shoots</li>
+          <li>Reels</li>
+          <li>Video</li>
+          <li>Wedding &amp; functions</li>
+        </ul>
+      </article>
+
+      <article class="frame" data-reveal tabindex="0">
+        <div class="frame-top">
+          <span class="frame-index">III</span>
+          <span class="frame-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="7" width="13" height="10" rx="1.2" stroke="currentColor" stroke-width="1.2" />
+              <path d="M16 10l5-2.5v9L16 14" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" />
+            </svg>
+          </span>
+        </div>
+        <h3>Shooting</h3>
+        <p>Gimbal for motion that flows, handheld-normal for moments that feel lived-in.</p>
+        <ul class="frame-list">
+          <li>Gimbal</li>
+          <li>Normal / handheld</li>
+        </ul>
+      </article>
+
+      <article class="frame" data-reveal tabindex="0">
+        <div class="frame-top">
+          <span class="frame-index">IV</span>
+          <span class="frame-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect x="3.5" y="3.5" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.2" />
+              <rect x="12.5" y="3.5" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.2" />
+              <rect x="3.5" y="12.5" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.2" />
+              <rect x="12.5" y="12.5" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+          </span>
+        </div>
+        <h3>Design &amp; Creative</h3>
+        <p>What gets seen before the video plays — the thumbnail, the poster, the print.</p>
+        <ul class="frame-list">
+          <li>Thumbnails</li>
+          <li>Social media creatives</li>
+          <li>Posters &amp; banners</li>
+          <li>Hoardings</li>
+          <li>Magazines</li>
+          <li>Albums</li>
+        </ul>
+      </article>
+
+      <article class="frame" data-reveal tabindex="0">
+        <div class="frame-top">
+          <span class="frame-index">V</span>
+          <span class="frame-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M4 12h16M4 12l4-4M4 12l4 4M20 12l-4-4M20 12l-4 4" stroke="currentColor" stroke-width="1.2"
+                stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+        </div>
+        <h3>Editing</h3>
+        <p>Where footage becomes feeling — cut to the format, paced to the platform.</p>
+        <ul class="frame-list">
+          <li>Reel format</li>
+          <li>Full video</li>
+          <li>Slow-mo</li>
+          <li>Fast cut</li>
+          <li>Trailer cut</li>
+          <li>Funny cut</li>
+        </ul>
+      </article>
+
+      <article class="frame frame-wide" data-reveal tabindex="0">
+        <div class="frame-top">
+          <span class="frame-index">VI</span>
+          <span class="frame-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="4" width="18" height="13" rx="1.5" stroke="currentColor" stroke-width="1.2" />
+              <path d="M8 20.5h8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+            </svg>
+          </span>
+        </div>
+        <h3>Media Management</h3>
+        <p>Copyright-free, quality-checked, and placed exactly where your audience already is.</p>
+        <ul class="frame-list frame-list-inline">
+          <li>Instagram</li>
+          <li>Facebook</li>
+          <li>YouTube</li>
+          <li>Websites</li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="work" id="work">
+    <div class="section-head">
+      <p class="eyebrow" data-reveal>Selected output</p>
+      <h2 data-reveal>Formats we cut<br>for every screen.</h2>
+      <p class="section-desc" data-reveal>
+        A working reel of the formats that leave our timeline — drag to scrub through them.
+      </p>
+    </div>
+
+    <div class="filmstrip-wrap" data-reveal>
+      <div class="filmstrip" id="filmstrip">
+        <div class="clip" style="--h:28,58%,20%; --a:200,70%,55%;"><span class="clip-tag">01</span>
+          <h4>Product Shoot</h4>
+          <p>Studio &amp; precision lighting</p>
+        </div>
+        <div class="clip" style="--h:32,45%,18%; --a:35,80%,55%;"><span class="clip-tag">02</span>
+          <h4>Instagram Reel</h4>
+          <p>Fast cut · vertical</p>
+        </div>
+        <div class="clip" style="--h:210,35%,16%; --a:170,55%,50%;"><span class="clip-tag">03</span>
+          <h4>Wedding Film</h4>
+          <p>Storytelling · full length</p>
+        </div>
+        <div class="clip" style="--h:270,30%,17%; --a:280,60%,60%;"><span class="clip-tag">04</span>
+          <h4>Trailer Cut</h4>
+          <p>Teaser · promotional</p>
+        </div>
+        <div class="clip" style="--h:15,45%,17%; --a:15,85%,55%;"><span class="clip-tag">05</span>
+          <h4>Slow-mo Edit</h4>
+          <p>Cinematic pacing</p>
+        </div>
+        <div class="clip" style="--h:190,40%,16%; --a:190,70%,55%;"><span class="clip-tag">06</span>
+          <h4>Event Highlight</h4>
+          <p>Functions &amp; drama</p>
+        </div>
+        <div class="clip" style="--h:45,35%,18%; --a:45,80%,55%;"><span class="clip-tag">07</span>
+          <h4>Thumbnail Design</h4>
+          <p>Social media creative</p>
+        </div>
+        <div class="clip" style="--h:320,30%,17%; --a:320,60%,60%;"><span class="clip-tag">08</span>
+          <h4>Album Layout</h4>
+          <p>Print · magazine</p>
+        </div>
+      </div>
+    </div>
+    <p class="scrub-hint">← drag to scrub →</p>
+  </section>
+
+  <!-- ============ TEAM ============ -->
+  <section class="team" id="team">
+    <div class="section-head">
+      <p class="eyebrow" data-reveal>Behind the lens</p>
+      <h2 data-reveal>Four crafts.<br>One crew.</h2>
+      <p class="section-desc" data-reveal>Quint is a small, deliberate team — every project gets all four of us.</p>
+    </div>
+
+    <div class="crew">
+      <article class="crew-card" data-reveal>
+        <div class="crew-avatar"><span>S</span></div>
+        <h3>Sai</h3>
+        <p class="crew-role">Director &amp; Scripting</p>
+        <p class="crew-desc">Shapes the story before the lens ever opens — tone, arc and intent.</p>
+      </article>
+      <article class="crew-card" data-reveal>
+        <div class="crew-avatar"><span>R</span></div>
+        <h3>Rushi</h3>
+        <p class="crew-role">Cinematography &amp; Lighting</p>
+        <p class="crew-desc">Builds the light — from tungsten warmth to studio precision.</p>
+      </article>
+      <article class="crew-card" data-reveal>
+        <div class="crew-avatar"><span>K</span></div>
+        <h3>Kamal</h3>
+        <p class="crew-role">Shooting &amp; Gimbal</p>
+        <p class="crew-desc">Keeps the frame steady — gimbal or handheld, whatever the moment needs.</p>
+      </article>
+      <article class="crew-card" data-reveal>
+        <div class="crew-avatar"><span>K</span></div>
+        <h3>Khushal</h3>
+        <p class="crew-role">Editing &amp; Design</p>
+        <p class="crew-desc">Cuts the footage into feeling, and designs what gets seen first.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <p class="eyebrow" data-reveal>Let's make something</p>
+      <h2 data-reveal>Got a story that<br>needs a proper take?</h2>
+      <p class="section-desc" data-reveal>Tell us what you're shooting — product, wedding, reel or campaign — and we'll
+        take it from script to screen.</p>
+      <a href="mailto:hello@quintcreators.com" class="btn btn-primary btn-large" data-reveal>hello@quintcreators.com</a>
+
+      <div class="social-row" data-reveal>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="YouTube">YouTube</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="logo-text small">QUINT<span class="logo-sub">CREATORS</span></span>
+      <p>&copy; <span id="year"></span> Quint Creators. Scripted, shot and cut in-house.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
